@@ -145,7 +145,7 @@ const Skills = ({ darkMode }) => {
                                 </span>
                             </div>
 
-                            {/* Skill Bar */}
+                          
                             <div className={`w-full h-2 rounded-full overflow-hidden ${darkMode ? 'bg-white/10' : 'bg-gray-100'
                                 }`}>
                                 <div
@@ -157,7 +157,7 @@ const Skills = ({ darkMode }) => {
                     ))}
                 </div>
 
-                {/* Additional tech pills */}
+              
                 <div data-aos="fade-up" data-aos-delay="300" className="mt-12 text-center">
                     <p className={`text-sm mb-4 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
                         Also familiar with:
